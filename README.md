@@ -90,9 +90,18 @@ https://github.com/HarshKorde5?tab=repositories
 ## Developer Card
 
 <p align="center">
-  <a href="https://app.daily.dev/harshkorde"><img src="https://api.daily.dev/devcards/v2/JCfNZtLPNzTFifdLCBjRk.png?type=wide&r=biz" width="652" alt="Harsh Korde's Dev Card"/></a>
+  <a href="https://app.daily.dev/harshkorde"><img src="https://api.daily.dev/devcards/v2/lbZemljIgJlejd83EKKdc.png?r=9j8&type=wide" width="652" alt="Harsh Korde's Dev Card"/></a>
 </p>
 
 ---
 
+## Profile Views
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harshkorde5&label=Profile%20views&color=0e75b6&style=flat" alt="harshkorde5" /> </p>
+
+
+---
+
+<p align="center">
+  <i>"Closer to the metal than the marketing."</i>
+</p>

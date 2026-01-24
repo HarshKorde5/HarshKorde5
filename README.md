@@ -13,7 +13,7 @@
 
 ## About Me
 
-I’m a **full-stack software developer** who loves building systems that actually *work* in the real world  not just demos.
+I’m a **software developer** who loves building systems that actually *work* in the real world  not just demos.
 
 I’m at my best when I’m:
 - designing systems  
@@ -24,7 +24,7 @@ I’m at my best when I’m:
 I care deeply about **simplicity, clarity, and long-term maintainability**.
 
 **Quick facts:**
--  Built **90+ repositories**
+-  Built **20+ repositories**
 - Strong interest in **systems, tooling & architecture**
 - Based in **India**
 - Open to collaboration & meaningful projects

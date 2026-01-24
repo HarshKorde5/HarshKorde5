@@ -4,6 +4,13 @@
 
 <h3 align="center">A Master's in Computer Science from India.</h3>
 
+<p align="center">
+  <a href="https://medium.com/@kordeharsh05"><img src="https://img.shields.io/badge/Blog-22c55e?style=for-the-badge&logo=hashnode&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/harshkorde5"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin"/></a>
+  <a href="mailto:kordeharsh05@gmail.com"><img src="https://img.shields.io/badge/Leetcode-FFFF00"/></a>
+  <a href="https://leetcode.com/u/Harsh_Korde/"><img src=""/></a>
+</p>
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harshkorde5&label=Profile%20views&color=0e75b6&style=flat" alt="harshkorde5" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harshkorde5" alt="harshkorde5" /></a> </p>

@@ -67,11 +67,12 @@ https://github.com/HarshKorde5?tab=repositories
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshKorde5&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=HarshKorde5&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats-ruby-one-i5j428tibd.vercel.app/api/top-langs/?username=harshkorde5&layout=compact&theme=tokyonight" height="170"/>
+  <img src="https://streak-stats.demolab.com?user=harshkorde5&theme=tokyonight" height="170"/>
 </p>
 
 <p align="center">
+  <img src="https://github-readme-stats-ruby-one-i5j428tibd.vercel.app/api?username=harshkorde5&show_icons=true&theme=tokyonight" height="170"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HarshKorde5&theme=tokyonight" />
 </p>
 
